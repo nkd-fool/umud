@@ -4,15 +4,15 @@
   "kind": "resize_mask_to_image_nearest",
   "evidence": [
     {
-      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\native_label_census.json",
+      "path": "work/real_label_inspection/native_label_census.json",
       "sha256": "8a883185c59f03bf9e400dce9816bde94ea5b290559068546432c8c77475e80b"
     },
     {
-      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\visual_sample_manifest.json",
+      "path": "work/real_label_inspection/visual_sample_manifest.json",
       "sha256": "b230877e9325dc70e60b620a3ea334dece0530688a8071cc1279099e3b7cecb9"
     },
     {
-      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\official_model_training.py",
+      "path": "work/real_label_inspection/official_model_training.py",
       "sha256": "a08d9a481d0869b59d9fc61345d73187e9b213bf42d8e0ee8438210ad6057678"
     }
   ],

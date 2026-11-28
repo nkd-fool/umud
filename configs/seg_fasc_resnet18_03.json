@@ -13,7 +13,7 @@
   "max_train_batches": 0,
   "max_val_batches": 0,
   "model": "resnet18_imagenet_v1_unet_gn",
-  "pretrained_path": "D:\\codex\\projects\\umud\\data\\pretrained\\resnet18-f37072fd.pth",
+  "pretrained_path": "data/pretrained/resnet18-f37072fd.pth",
   "pretrained_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
   "model_factor": "architecture+ImageNet initialization+RGB normalization+encoder BatchNorm"
 }
