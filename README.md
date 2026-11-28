@@ -50,7 +50,7 @@ python solution/replay.py stage78/test stage78/submission_physical78.csv replay.
 Get-FileHash replay.csv -Algorithm SHA256
 ```
 
-历史提交有 309 行预测，列顺序为 `image_id,pa_deg,fl_mm,mt_mm`。对应文件的 SHA-256 为 `631ab1f4ec27ea89f2434d1f9303ccec4005c9f8926cdfa0668071f664ace8a7`。
+已用上述 GPU 入口从全部 309 张原始测试图像重新生成提交，也已从阶段 78 缓存独立回放。两条路径的输出均与历史提交逐字节一致。CSV 有 309 行预测，列顺序为 `image_id,pa_deg,fl_mm,mt_mm`。文件的 SHA-256 为 `631ab1f4ec27ea89f2434d1f9303ccec4005c9f8926cdfa0668071f664ace8a7`。
 
 ### 其他代码
 
