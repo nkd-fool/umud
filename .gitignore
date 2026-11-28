@@ -1,0 +1,9 @@
+data/
+outputs/
+runs/
+.venv/
+__pycache__/
+*.zip
+*.pt
+*.pth
+.env*

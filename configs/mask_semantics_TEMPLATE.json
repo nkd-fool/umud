@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "software_fixture": false,
+  "tasks": {
+    "apo": {},
+    "fasc": {}
+  },
+  "instructions": "Do not train until original masks, their native pixel values, palettes, and image-mask overlays have been inspected. For every observed mode in each task, add a rule with verified=true, foreground_values, background_values, and an evidence path or citation describing that inspection. Never infer foreground solely from mode=P or from positive pixel values. If the same task/mode has inconsistent encodings, stop and extend the mapping to verified file subsets before training. This empty template intentionally blocks training."
+}

@@ -1,0 +1,19 @@
+{
+  "run_kind": "ablation",
+  "size": 512,
+  "width": 16,
+  "batch_size": 8,
+  "epochs": 20,
+  "seed": 20261018,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "amp": true,
+  "flip": 0.0,
+  "brightness": 0.0,
+  "max_train_batches": 0,
+  "max_val_batches": 0,
+  "model": "resnet18_imagenet_v1_unet_gn",
+  "pretrained_path": "D:\\codex\\projects\\umud\\data\\pretrained\\resnet18-f37072fd.pth",
+  "pretrained_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "model_factor": "architecture+ImageNet initialization+RGB normalization+encoder BatchNorm"
+}

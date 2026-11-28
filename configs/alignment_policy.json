@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "verified": true,
+  "kind": "resize_mask_to_image_nearest",
+  "evidence": [
+    {
+      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\native_label_census.json",
+      "sha256": "8a883185c59f03bf9e400dce9816bde94ea5b290559068546432c8c77475e80b"
+    },
+    {
+      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\visual_sample_manifest.json",
+      "sha256": "b230877e9325dc70e60b620a3ea334dece0530688a8071cc1279099e3b7cecb9"
+    },
+    {
+      "path": "D:\\codex\\projects\\umud\\work\\real_label_inspection\\official_model_training.py",
+      "sha256": "a08d9a481d0869b59d9fc61345d73187e9b213bf42d8e0ee8438210ad6057678"
+    }
+  ],
+  "review": "Root and label inspection agent visually reviewed shape strata plus official full-frame independent resize logic at lines 626-640. Preserve full field of view; nearest-neighbor categorical mask mapping only.",
+  "tasks": {
+    "apo": {
+      "allowed_pairs": [
+        {
+          "image": [
+            512,
+            512
+          ],
+          "mask": [
+            512,
+            512
+          ]
+        },
+        {
+          "image": [
+            660,
+            556
+          ],
+          "mask": [
+            660,
+            556
+          ]
+        },
+        {
+          "image": [
+            800,
+            600
+          ],
+          "mask": [
+            800,
+            600
+          ]
+        },
+        {
+          "image": [
+            800,
+            652
+          ],
+          "mask": [
+            800,
+            652
+          ]
+        },
+        {
+          "image": [
+            1074,
+            688
+          ],
+          "mask": [
+            1074,
+            688
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            660,
+            556
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            800,
+            652
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1152,
+            864
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1234,
+            687
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1234,
+            688
+          ]
+        },
+        {
+          "image": [
+            1234,
+            688
+          ],
+          "mask": [
+            1234,
+            688
+          ]
+        }
+      ]
+    },
+    "fasc": {
+      "allowed_pairs": [
+        {
+          "image": [
+            512,
+            512
+          ],
+          "mask": [
+            512,
+            512
+          ]
+        },
+        {
+          "image": [
+            760,
+            500
+          ],
+          "mask": [
+            760,
+            500
+          ]
+        },
+        {
+          "image": [
+            800,
+            600
+          ],
+          "mask": [
+            800,
+            600
+          ]
+        },
+        {
+          "image": [
+            800,
+            652
+          ],
+          "mask": [
+            800,
+            652
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            660,
+            556
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            800,
+            600
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            800,
+            652
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            996,
+            556
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1074,
+            688
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1088,
+            644
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1152,
+            864
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1196,
+            768
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1234,
+            687
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1234,
+            688
+          ]
+        },
+        {
+          "image": [
+            1200,
+            800
+          ],
+          "mask": [
+            1340,
+            810
+          ]
+        },
+        {
+          "image": [
+            1640,
+            1080
+          ],
+          "mask": [
+            1640,
+            1080
+          ]
+        }
+      ]
+    }
+  }
+}
